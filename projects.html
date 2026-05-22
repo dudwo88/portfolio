@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Arvin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">ARV<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-burger" id="burger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <section class="page-hero grid-bg">
+    <p class="label">[ What I've Built ]</p>
+    <h1>Projects</h1>
+    <p>Real hardware. Real code. Real problems solved.</p>
+  </section>
+
+  <section class="projects-section">
+
+    <!-- PROJECT 01 -->
+    <div class="proj-card">
+      <div class="proj-head">
+        <div class="proj-num">01</div>
+        <div class="proj-info">
+          <span class="proj-badge">⭐ Flagship</span>
+          <h2>The AI Pool Guard</h2>
+          <p class="proj-sub">v1.0 · AI Security System</p>
+        </div>
+      </div>
+
+      <p class="proj-desc">
+        A basement surveillance system that monitors a restricted zone using a ceiling-mounted webcam and OpenCV computer vision.
+        When the lifeguard leaves and an intruder enters the red danger zone, a Python script sends a Bluetooth command to a
+        LEGO Boost robot — which immediately spins, beeps, and waves a flag while the computer speaker plays a voice warning.
+      </p>
+
+      <div class="proj-tags">
+        <span class="tag">Python 3</span>
+        <span class="tag">OpenCV</span>
+        <span class="tag">pylgbst</span>
+        <span class="tag">Bluetooth LE</span>
+        <span class="tag">Lubuntu Linux</span>
+        <span class="tag">LEGO Boost</span>
+        <span class="tag">pyttsx3</span>
+      </div>
+
+      <div class="proj-links">
+        <a href="https://github.com/" class="btn btn-solid" target="_blank">GitHub →</a>
+        <a href="#workflow" class="btn btn-outline">How it works ↓</a>
+      </div>
+
+      <!-- workflow diagram -->
+      <div class="workflow" id="workflow">
+        <div class="wf-step">
+          <div class="wf-num">01</div>
+          <h4>Capture</h4>
+          <p>USB webcam streams live video from the ceiling via <code>cv2.VideoCapture()</code>.</p>
+        </div>
+        <div class="wf-step">
+          <div class="wf-num">02</div>
+          <h4>Analyse</h4>
+          <p>Frames converted to HSV. Colour mask detects guard uniform. Contours find motion in the red zone.</p>
+        </div>
+        <div class="wf-step">
+          <div class="wf-num">03</div>
+          <h4>Decide</h4>
+          <p><code>IF</code> no uniform <code>AND</code> motion in zone → trigger alarm pipeline.</p>
+        </div>
+        <div class="wf-step">
+          <div class="wf-num">04</div>
+          <h4>Respond</h4>
+          <p><code>pylgbst</code> sends Bluetooth command. Robot spins + beeps + waves flag. Speaker plays alert.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MORE COMING -->
+    <h3 class="section-head">More Coming Soon</h3>
+    <div class="coming-grid">
+      <div class="coming-card">
+        <div class="proj-num">02</div>
+        <h4>OpenCV Motion Module</h4>
+        <p>Standalone HSV colour detector and danger-zone contour tracker — the CV sub-system of the Pool Guard.</p>
+        <div class="proj-tags"><span class="tag">Python</span><span class="tag">OpenCV</span></div>
+      </div>
+      <div class="coming-card">
+        <div class="proj-num">03</div>
+        <h4>LEGO Boost Alarm Robot</h4>
+        <p>Bluetooth-controlled robot that executes spin, beep, and flag-wave sequences on Python command.</p>
+        <div class="proj-tags"><span class="tag">Python</span><span class="tag">pylgbst</span><span class="tag">BT</span></div>
+      </div>
+      <div class="coming-card">
+        <div class="proj-num">04</div>
+        <h4>v2.0 Web Dashboard</h4>
+        <p>Flask web UI with live camera feed, event log, and email/SMS alert integration.</p>
+        <div class="proj-tags"><span class="tag">Flask</span><span class="tag">HTML/CSS</span><span class="tag">SQLite</span></div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    <span>© 2025 Arvin</span>
+    <span class="footer-sep">·</span>
+    <a href="https://github.com/" target="_blank">GitHub</a>
+    <span class="footer-sep">·</span>
+    <a href="contact.html">Contact</a>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

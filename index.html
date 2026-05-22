@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arvin — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">ARV<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-burger" id="burger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero grid-bg">
+    <div class="hero-content">
+      <p class="label">[ Grade 10 · Engineer in Training ]</p>
+      <h1 class="hero-name">Hi, I'm<br><span class="hl">Arvin.</span></h1>
+      <p class="hero-sub">
+        I build things that <em>see</em>, <em>think</em>, and <em>act</em>.<br>
+        Python · Computer Vision · Robotics
+      </p>
+      <div class="hero-btns">
+        <a href="projects.html" class="btn btn-solid">View Projects</a>
+        <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+
+    <!-- terminal -->
+    <div class="hero-terminal">
+      <div class="term-bar">
+        <span class="term-dot r"></span>
+        <span class="term-dot y"></span>
+        <span class="term-dot g"></span>
+        <span class="term-file">main.py</span>
+      </div>
+      <div class="term-body">
+        <span class="t"><span class="kw">import</span> <span class="mod">cv2</span>, <span class="mod">pylgbst</span></span>
+        <span class="t">&nbsp;</span>
+        <span class="t"><span class="kw">def</span> <span class="fn">guard_check</span>(frame):</span>
+        <span class="t t-i1"><span class="kw">if not</span> uniform_visible(frame):</span>
+        <span class="t t-i2"><span class="kw">if</span> motion_in_zone(frame):</span>
+        <span class="t t-i3"><span class="fn">robot</span>.alarm() <span class="cm"># 🚨</span></span>
+        <span class="t t-i3"><span class="fn">speaker</span>.warn()</span>
+        <span class="t">&nbsp;</span>
+        <span class="t cm"># AI Pool Guard v1.0</span>
+        <span class="t cm"># — Arvin, Grade 10</span>
+        <span class="cursor">▌</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section class="feat-section">
+    <p class="label">[ Featured Project ]</p>
+    <h2>The AI Pool Guard</h2>
+    <p class="sub">An AI security system that monitors a restricted zone using a webcam, OpenCV, and a LEGO Boost robot — built in my basement.</p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">👁</div>
+        <h3>DETECT</h3>
+        <p>OpenCV analyses live video frames. HSV colour filtering tracks the guard's uniform. Contour detection spots intruders in the red zone.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🧠</div>
+        <h3>DECIDE</h3>
+        <p>Python logic: <code>IF</code> no uniform visible <code>AND</code> motion inside the danger zone → fire the alarm pipeline.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🤖</div>
+        <h3>RESPOND</h3>
+        <p>LEGO Boost receives a Bluetooth command, spins 360°, beeps, and waves its flag. Speaker plays a voice warning.</p>
+      </div>
+    </div>
+
+    <a href="projects.html" class="btn btn-solid">See Full Project →</a>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat">
+      <span class="stat-n">3</span>
+      <span class="stat-l">Projects Built</span>
+    </div>
+    <div class="stat">
+      <span class="stat-n">5+</span>
+      <span class="stat-l">Technologies</span>
+    </div>
+    <div class="stat">
+      <span class="stat-n">10</span>
+      <span class="stat-l">Weeks · Build Time</span>
+    </div>
+    <div class="stat">
+      <span class="stat-n">10</span>
+      <span class="stat-l">Grade</span>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© 2025 Arvin</span>
+    <span class="footer-sep">·</span>
+    <a href="https://github.com/" target="_blank">GitHub</a>
+    <span class="footer-sep">·</span>
+    <a href="contact.html">Contact</a>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
